@@ -1,0 +1,1 @@
+export const baseUrl = "https://careapi-fgix.onrender.com/api/v1";
